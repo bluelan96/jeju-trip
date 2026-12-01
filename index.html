@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>濟州島行程手冊 12/2–12/7</title>
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--tx:#1f2933;--mu:#6b7785;--ln:#e2e8ee;--ac:#0e7c86;--ac2:#e8f4f5;--sea:#cfe8f1;--land:#f3ead8;--landln:#cdbd98;
+--d1:#e4572e;--d2:#f3a712;--d3:#2e86ab;--d4:#7b4fb0;--d5:#2a9d5c;--d6:#6b7785;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171c;--card:#1b232b;--tx:#e8edf1;--mu:#9aa7b3;--ln:#2b3640;--ac:#4cc3cd;--ac2:#18323a;--sea:#17303c;--land:#3a352a;--landln:#6e6347}}
+:root[data-theme="dark"]{--bg:#12171c;--card:#1b232b;--tx:#e8edf1;--mu:#9aa7b3;--ln:#2b3640;--ac:#4cc3cd;--ac2:#18323a;--sea:#17303c;--land:#3a352a;--landln:#6e6347}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{padding:28px 18px 18px;background:linear-gradient(135deg,#0e7c86,#2e86ab);color:#fff}
+header h1{margin:0 0 4px;font-size:26px}header p{margin:0;opacity:.9}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px 40px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--ln);display:flex;gap:6px;overflow-x:auto;padding:8px 14px}
+nav a{flex:none;padding:6px 12px;border-radius:16px;background:var(--ac2);color:var(--ac);text-decoration:none;font-size:14px;font-weight:600}
+section{margin-top:24px}
+h2{font-size:20px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.info{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (max-width:520px){.info{grid-template-columns:1fr}}
+.info b{display:block;color:var(--ac);font-size:13px}
+.day{border-left:6px solid var(--c)}
+.day h3{margin:0;font-size:17px}.day .sub{color:var(--mu);font-size:13px;margin-bottom:8px}
+.day ul{list-style:none;margin:0;padding:0}
+.day li{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--ln)}
+.day li:first-child{border-top:0}
+.day time{flex:none;width:48px;color:var(--c);font-weight:700;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12px;background:var(--ac2);color:var(--ac);border-radius:8px;padding:0 7px;margin-left:6px}
+.pk h4{margin:10px 0 4px;font-size:15px;color:var(--ac)}
+.pk label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}
+.pk input{margin-top:6px;width:18px;height:18px;accent-color:var(--ac)}
+.pk input:checked+span{text-decoration:line-through;color:var(--mu)}
+.bar{height:8px;background:var(--ln);border-radius:4px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .2s}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chips button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:16px;padding:4px 12px;font-size:14px;cursor:pointer}
+.chips button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.map{overflow-x:auto}
+svg{width:100%;min-width:520px;height:auto;display:block}
+svg text{font:12px -apple-system,"Noto Sans TC","PingFang TC",sans-serif;fill:var(--tx);paint-order:stroke;stroke:var(--sea);stroke-width:3px}
+.note{color:var(--mu);font-size:13px}
+.wx{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;background:var(--ac2);border-radius:10px;padding:6px 10px;margin-bottom:8px;font-size:14px}.wx b{font-size:20px}
+.fd{padding:12px 14px}.fd h3{margin:0 0 2px;font-size:16px}.fd .ko{font-size:13px;color:var(--mu);word-break:break-all}.fd .hr{font-size:14px;margin-top:4px}
+.fd .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}.fd a{color:var(--ac);font-size:13px;font-weight:600;text-decoration:none}
+.off{background:rgba(228,87,46,.15);color:#e4572e}.sch{background:var(--ac2);color:var(--ac)}.tag.off,.tag.sch{margin-left:0}
+#food h4{margin:14px 0 6px;color:var(--ac)}
+.cover{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:linear-gradient(180deg,#0b3c49 0%,#1f6f8b 55%,#8fc9dc 100%);overflow:hidden;padding:calc(env(safe-area-inset-top,0px) + 24px) 20px calc(env(safe-area-inset-bottom,0px) + 90px)}
+.cover .cin{position:relative;z-index:2;max-width:520px}
+.cover .eb{letter-spacing:.3em;font-size:12px;opacity:.85}
+.cover h1{font-size:clamp(40px,12vw,64px);line-height:1.15;margin:12px 0}
+.cover .dt{font-size:18px;margin:0 0 16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px}
+.pills span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:4px 12px;font-size:14px}
+.cd{font-size:15px;margin-bottom:20px;opacity:.95}
+.go{display:inline-block;background:#fff;color:#0b3c49;padding:10px 22px;border-radius:24px;font-weight:700;text-decoration:none}
+.mt{position:absolute;left:0;right:0;bottom:0;width:100%;height:34%;z-index:1}
+.snow{position:absolute;inset:0;z-index:1;opacity:.8;background-size:260px 220px;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(3px 3px at 90px 120px,#fff,transparent),radial-gradient(2px 2px at 160px 60px,#fff,transparent),radial-gradient(3px 3px at 240px 180px,#fff,transparent);animation:fall 14s linear infinite}
+@keyframes fall{to{background-position:-40px 220px}}
+@media (prefers-reduced-motion:reduce){.snow{animation:none}}
+</style>
+</head>
+<body>
+<div class="cover"><div class="snow" aria-hidden="true"></div>
+<svg class="mt" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><circle cx="470" cy="60" r="22" fill="#f3a712"/><path d="M0,200 L0,140 L110,100 L200,135 L300,45 L400,120 L500,85 L600,125 L600,200Z" fill="#164f63"/><path d="M250,100 L300,45 L350,100 L328,92 L300,112 L272,92Z" fill="#fff"/><path d="M0,200 L0,165 C120,145 220,175 330,155 C440,135 520,165 600,152 L600,200Z" fill="var(--bg)"/></svg>
+<div class="cin"><div class="eb">JEJU ISLAND・2026</div><h1>🍊 去濟州島<br>看下雪</h1><p class="dt">12/2（三）– 12/7（一）｜6 天 5 夜</p>
+<div class="pills"><span>👥 五人自駕</span><span>✈️ IT654／IT655</span><span>🏠 涯月 Airbnb</span></div>
+<div class="cd" id="cd"></div><a class="go" href="#info">開始瀏覽 ↓</a></div></div>
+<script>(function(){var el=document.getElementById("cd"),n=new Date(),s=new Date("2026-12-02T06:30:00+08:00"),e=new Date("2026-12-07T12:55:00+08:00");
+if(n<s){var h=Math.floor((s-n)/36e5);el.textContent="距離出發還有 "+Math.floor(h/24)+" 天 "+(h%24)+" 小時"}else if(n<e){el.textContent="旅程進行中，玩得開心！"}else{el.textContent="旅程結束，下次見！"}})();</script>
+<nav><a href="#info">基本資訊</a><a href="#plan">行程表</a><a href="#food">餐廳</a><a href="#map">地圖</a><a href="#pack">行李清單</a></nav>
+<div class="wrap">
+
+<section id="info"><h2>基本資訊</h2>
+<div class="card info">
+<div><b>去程 IT654</b>12/2（三）桃園 06:30 → 濟州 09:20</div>
+<div><b>回程 IT655</b>12/7（一）濟州 11:40 → 桃園 12:55</div>
+<div><b>住宿</b>涯月 Airbnb（連住 5 晚）<br><span class="note">104-12 Beondeureu-gil, Aewol-eup, Jeju</span></div>
+<div><b>租車</b>12/2 濟州機場取車、12/7 清晨還車（樂天租車）</div>
+</div>
+<div class="card note">🚗 取車請帶：護照、國際駕照＋台灣駕照正本、駕駛本人信用卡、租車憑證。　📱 導航用 Naver Map；9.81 Park 入場需先下載 9.81 APP。</div>
+</section>
+
+<section id="plan"><h2>行程表</h2><div class="card note">🌤 整體預報偏暖，氣象廳預估 12/2–12/7 氣溫高於往年，平地不太可能下雪；12/6、12/7 濟州有降雨機會。氣溫與天氣為 11/30 查詢，預報會變動，出發前請再確認。</div><div id="days"></div></section>
+
+<section id="map"><h2>簡易地圖</h2>
+<div class="card">
+<div class="chips" id="chips"></div>
+<div class="map">
+<svg viewBox="0 0 600 300" role="img" aria-label="濟州島示意地圖">
+<rect width="600" height="300" fill="var(--sea)" rx="12"/>
+<path d="M58,150 C68,100 130,84 200,74 C300,54 420,44 500,68 C545,80 548,118 520,128 C470,152 400,186 330,216 C250,238 150,228 98,202 C68,186 52,170 58,150Z" fill="var(--land)" stroke="var(--landln)" stroke-width="2"/>
+<ellipse cx="262" cy="150" rx="26" ry="16" fill="none" stroke="var(--landln)" stroke-dasharray="3 3"/>
+<text x="262" y="154" text-anchor="middle" style="fill:var(--mu);stroke:none;font-size:11px">漢拏山</text>
+<g id="pins"></g>
+<g transform="translate(560,30)" style="font-size:12px"><path d="M0,16 L0,-6 M0,-6 L-5,2 M0,-6 L5,2" stroke="var(--tx)" stroke-width="2" fill="none"/><text x="-3" y="30" style="stroke:none">北</text></g>
+</svg></div>
+<p class="note">※ 示意圖，位置為大概方位、非精確比例；實際路線請用 Naver Map。點上方日期可只看當天景點，★ 為住宿。</p>
+</div>
+</section>
+
+<section id="food"><h2>餐廳清單</h2><div id="foods"></div><p class="note">※ 資料來自你的願望清單，營業時間與公休日出發前請再用 Naver Map 確認。點「地圖」會用地址或店名在 Naver Map 搜尋。</p></section>
+
+<section id="pack"><h2>行李清單</h2>
+<div class="card pk"><div id="pcount" class="note"></div><div class="bar"><i id="pbar"></i></div><div id="plist"></div></div>
+</section>
+</div>
+
+<script>
+var DAYS=[
+{d:"12/2（三）",t:"市區・涯月線（五日市場：濟州民俗、表善民俗）",c:"--d1",i:[["09:20","濟州機場取車（樂天租車）"],["10:00","你好鮑魚"],["11:00","濟州民俗五日市場","今天是 2 日市"],["12:00","梨湖木筏海水浴場・彩虹道路・麥當勞 DT 店"],["13:00","Noraba"],["14:00","涯月咖啡街（Haejigae／清水堂／Verish）"],["16:00","入住涯月民宿"],["18:00","豚舍豚"],["19:00","OY／DAISO"],["21:00","宵夜"]]},
+{d:"12/3（四）",t:"9.81 Park・西歸浦線（五日市場：中文鄉土）",c:"--d2",i:[["09:00","9.81 Park（9:00 到）","需下載 9.81 APP"],["11:00","WE（午餐）"],["12:00","西歸浦每日偶來市場（橘子大福、黑豬肉包…）"],["14:00","감따남 橘子咖啡廳"],["16:00","柱狀節理岩"],["17:00","濟州 Saekdal 食堂（無骨辣燉白帶魚）"],["19:00","聖誕市集・Christmas Museum"],["21:00","宵夜"]]},
+{d:"12/4（五）",t:"牛島・東線（五日市場：翰林、西歸浦鄉土、城山古城）",c:"--d3",i:[["09:00","大蒜麵包"],["10:00","orrr coffee"],["11:00","城山港 → 牛島"],["12:00","牛島租車・Blanc Rocher 花生冰淇淋・哈哈呵呵漢堡"],["15:00","牛島 → 城山港"],["16:00","城山點心屋（海女燒）"],["17:00","城山日出峰"],["18:00","月高家","可 Naver Map 預約"],["19:00","Lotte Mart"],["21:00","宵夜"]]},
+{d:"12/5（六）",t:"市區線（五日市場：細花民俗）",c:"--d4",i:[["09:00","姐妹麵館"],["11:00","NEXON Museum"],["13:00","龍頭岩・coo 杜拜巧克力・達克瓦茲"],["15:00","東門市場・東門市場地下街・七星街"],["18:00","大元家／今日肥腸"],["21:00","宵夜"]]},
+{d:"12/6（日）",t:"東線・蓮洞（五日市場：咸德、大靜）",c:"--d5",i:[["09:00","Uncle 捲餅屋"],["11:00","月汀里海水浴場（海邊照相機）"],["12:00","萬丈窟"],["13:00","夢炭"],["15:00","倫敦貝果／小狗咖啡 Object"],["17:00","蓮洞商圈（Mandarin／Hetras…）"],["19:00","蓮洞本家"],["21:00","宵夜"]]},
+{d:"12/7（一）",t:"回程",c:"--d6",i:[["08:00","樂天租車還車"],["09:00","濟州機場（9:40 Check in）"],["11:40","IT655 起飛 → 12:55 抵達桃園"]]}
+];
+var WX=[["⛅","13–19°C","降雨 30%","下午起可能有短暫小雨，備輕便雨具"],["🌦","12–19°C","降雨 30%","上午可能有零星小雨，下午大致轉晴"],["☁️","12–16°C","降雨機率低","陰天，戶外與搭船多帶一件外套"],["☁️","16–20°C","降雨機率低","陰天，氣溫較暖"],["🌧","19–20°C","降雨 60%","濟州有雨，建議帶雨具並備室內備案"],["🌦","15–18°C","可能降雨","南部與濟州可能下雨，回程留意機場動態"]];
+function wx(n){var w=WX[n];return '<div class="wx"><b>'+w[0]+'</b><span>'+w[1]+'</span><span>☔ '+w[2]+'</span><span class="note">'+w[3]+'</span></div>'}
+var h="";DAYS.forEach(function(x,n){h+='<div class="card day" id="d'+(n+1)+'" style="--c:var('+x.c+')"><h3>Day '+(n+1)+'・'+x.d+'</h3><div class="sub">'+x.t+'</div>'+wx(n)+'<ul>';
+x.i.forEach(function(r){h+='<li><time>'+r[0]+'</time><span>'+r[1]+(r[2]?'<span class="tag">'+r[2]+'</span>':'')+'</span></li>'});h+='</ul></div>'});
+document.getElementById("days").innerHTML=h;
+
+var PINS=[
+[270,80,"濟州市區・機場",[1,4,5,6]],[160,100,"涯月（Noraba・咖啡街）",[1]],
+[184,134,"9.81 Park",[2]],[306,214,"偶來市場",[2]],[222,220,"柱狀節理岩",[2]],
+[354,62,"大蒜麵包",[3]],[444,56,"月汀里・月高家",[3,5]],[432,72,"萬丈窟",[5]],[522,108,"城山日出峰・港",[3]],[550,80,"牛島",[3]]];
+var COL=["","--d1","--d2","--d3","--d4","--d5","--d6"],NS="http://www.w3.org/2000/svg",cur=0;
+function draw(){var g=document.getElementById("pins");g.innerHTML="";
+PINS.forEach(function(p){var on=!cur||p[3].indexOf(cur)>-1;var d=cur&&on?cur:p[3][0];
+var e=document.createElementNS(NS,"g");e.setAttribute("opacity",on?1:.15);
+var c=document.createElementNS(NS,"circle");c.setAttribute("cx",p[0]);c.setAttribute("cy",p[1]);c.setAttribute("r",7);c.setAttribute("fill","var("+COL[d]+")");c.setAttribute("stroke","#fff");c.setAttribute("stroke-width",2);
+var t=document.createElementNS(NS,"text");t.setAttribute("x",p[0]+10);t.setAttribute("y",p[1]+4);t.textContent=p[2];
+e.appendChild(c);e.appendChild(t);g.appendChild(e)});
+var s=document.createElementNS(NS,"text");s.setAttribute("x",150);s.setAttribute("y",86);s.textContent="★ 住宿";g.appendChild(s);
+}
+var ch=document.getElementById("chips");
+["全部","12/2","12/3","12/4","12/5","12/6"].forEach(function(l,i){var b=document.createElement("button");b.textContent=l;if(!i)b.className="on";
+b.onclick=function(){cur=i;[].forEach.call(ch.children,function(x,j){x.className=j==i?"on":""});draw()};ch.appendChild(b)});
+draw();
+
+var FOOD=[
+["豚舍豚","美食","제주 제주시 우평로 19","12:00–22:00","週二公休","12/2 18:00"],
+["大元家 海鮮鍋","美食","제주 제주시 도남로16길 15","09:00–21:00（15:00–16:30 休息）","週三公休","12/5 18:00","備選：今日肥腸（地址待補）"],
+["月高家 월고집","美食","제주 제주시 구좌읍 월정1길 16-1","11:00–22:00","週二公休","12/4 18:00","可用 Naver Map 線上預約"],
+["Noraba 海鮮麵","美食","제주 제주시 애월읍 애월해안로 570-1 1층","10:00–17:00（14:00–15:00 休息）","","12/2 13:00"],
+["姐妹麵條 자매국수","美食","제주 제주시 항골남길 46","09:00–18:00（14:30–16:10 休息）","週三公休","12/5 09:00","電話 +82 64-746-2222"],
+["熟成道","美食","","","","尚未排入","可線上候位；有濟州店、涯月店、中文店、咸德店，請選要去的分店"],
+["穡達食堂（白帶魚）","美食","제주 서귀포시 예래로 255-18 1층","10:00–20:50","","12/3 18:00"],
+["大蒜麵包","美食","제주 제주시 조천읍 조함해안로 552-3","07:00–22:00","","12/4 09:00"],
+["哈哈呵呵漢堡（牛島）","美食","제주 제주시 우도면 우도해안길 532","10:30–17:00","","12/4 12:00"],
+["Blanc Rocher 花生冰淇淋（牛島）","美食","","10:00–17:00","","12/4 12:00"],
+["三性穴海鮮湯","美食","제주 제주시 선덕로5길 20 원조 살아있는","10:30–21:00","","尚未排入"],
+["偶來麵條 올래국수","美食","제주 제주시 귀아랑길 24","08:00–15:00","週日公休","尚未排入","12/6 是週日，若要去請改排其他天"],
+["蓮洞本家","美食","","","","12/6 19:00","地址、營業時間待補"],
+["夢炭","美食","","","","12/6 13:00","地址、營業時間待補"],
+["Uncle 捲餅屋","美食","","","","12/6 09:00","地址、營業時間待補"],
+["倫敦貝果／小狗咖啡 Object","美食","","","","12/6 15:00","地址、營業時間待補"],
+["WE（午餐）","美食","","","","12/3 11:00","地址、營業時間待補"],
+["Orrrrrrrrr 咖啡","咖啡","제주 서귀포시 성산읍 해맞이해안로 2714","10:00–19:00","","12/4 10:00"],
+["Haejigae Cafe 해지개","咖啡","제주 제주시 애월읍 애월북서길 52","09:00–21:00","","12/2 14:00 涯月咖啡街"],
+["감따남 橘子咖啡廳","咖啡","","","","12/3 14:00","地址、營業時間待補"],
+["楓之谷咖啡廳","咖啡","제주 제주시 노형동 86","10:00–18:00","週一公休","尚未排入"]];
+var fh="",lastT="";FOOD.forEach(function(f){if(f[1]!=lastT){fh+="<h4>"+(f[1]=="美食"?"🍜 美食":"☕ 咖啡")+"</h4>";lastT=f[1]}
+var q=encodeURIComponent(f[2]||f[0].split("（")[0]);
+fh+='<div class="card fd"><h3>'+f[0]+'</h3>'+(f[2]?'<div class="ko">'+f[2]+'</div>':'')+(f[3]?'<div class="hr">🕘 '+f[3]+'</div>':'')+(f[6]?'<div class="note">'+f[6]+'</div>':'')+'<div class="row">'+(f[4]?'<span class="tag off">'+f[4]+'</span>':'')+'<span class="tag sch">'+f[5]+'</span><a href="https://map.naver.com/p/search/'+q+'" target="_blank" rel="noopener">📍 地圖</a></div></div>'});
+document.getElementById("foods").innerHTML=fh;
+
+var PACK=[
+["證件與手續",["護照（效期 6 個月以上）","國際駕照（汽車、機車）＋台灣駕照正本","電子入境卡 e-Arrival Card（11/29 起可填，抵達前 3 天內）","外交部領事事務局 LINE：出國登錄","旅平險","租車憑證、住宿資料截圖"]],
+["錢與網路",["韓幣少量現金（多數可刷卡）","信用卡（駕駛本人名下）","eSIM 設定好","下載 Naver Map","下載 9.81 APP"]],
+["電子用品",["行動電源（隨身，不可託運）","充電線、手機車架、車充","韓國轉接頭（雙圓孔）"]],
+["衣物與雨具",["防風防水外套","保暖內層、毛帽、手套、圍巾","防滑鞋／雨鞋","雨傘或雨衣","暖暖包"]],
+["藥品與盥洗",["個人常備藥（原包裝）","腸胃藥、感冒藥、OK 繃","護唇膏、乳液","墨鏡"]],
+["貼身衣物",["內衣褲","襪子（每天 1 雙＋備用，含 1–2 雙保暖襪）","睡衣／家居服"]],
+["盥洗用品",["牙刷、牙膏（旅行組）","洗面乳、卸妝用品","梳子、髮圈、髮夾","衛生用品（生理期用品等）","隱形眼鏡、保養液或備用眼鏡（需要者）","刮鬍刀（需要者）","乾洗手、濕紙巾、面紙","液體分裝瓶（隨身 100ml 以下、總量 1 公升內，放透明夾鏈袋）"]],
+["保養與彩妝",["基礎保養（化妝水、乳液、面霜）","防曬乳","底妝（粉底、氣墊、遮瑕）","眼妝與唇彩（眉筆、眼影、睫毛膏、口紅）","定妝（蜜粉或噴霧）","彩妝工具（粉撲、刷具、睫毛夾）","卸妝水、棉片","面膜（飛機上與乾冷天氣保濕）","護手霜、護唇膏","隨身小鏡子"]],
+["其他",["大塑膠袋（裝濕衣物）","購物用折疊袋"]]];
+var KEY="jeju-pack",st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+var ph="",tot=0;PACK.forEach(function(g,a){ph+="<h4>"+g[0]+"</h4>";g[1].forEach(function(t,b){var k=a+"-"+b;tot++;ph+='<label><input type="checkbox" data-k="'+k+'"'+(st[k]?" checked":"")+'><span>'+t+"</span></label>"})});
+document.getElementById("plist").innerHTML=ph;
+function upd(){var n=document.querySelectorAll("#plist input:checked").length;document.getElementById("pcount").textContent="已完成 "+n+" / "+tot;document.getElementById("pbar").style.width=(n/tot*100)+"%"}
+document.getElementById("plist").addEventListener("change",function(e){st[e.target.dataset.k]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(x){}upd()});
+upd();
+</script>
+</body>
+</html>
